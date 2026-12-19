@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://2020minifam2-afk.github.io/antrich-deals/sitemap.xml
