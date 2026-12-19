@@ -7,6 +7,7 @@
 
 ## 주요 기능
 
+- **오늘 진짜 싼 TOP 5** 섹션(히어로 아래): 오늘 골드박스에서 이전 특가·오픈마켓 최저가와 교차 검증한 5개 상품을 순위 배지, 와우/일반 가격, 단위당 가격, 비교 근거, 출처 라벨과 함께 표시
 - 모바일 우선 반응형 카드 그리드 (2열 → 3열 → 4열 → 5열)
 - 카테고리 필터 탭: 전체 / 골드박스 / 식품·생필품 / 가전·디지털 / 뷰티·패션 / 생활·취미
 - 상품명 검색(공백으로 여러 단어 검색 가능), 정렬(추천순 · 가격 낮은순 · 가격 높은순)
@@ -27,6 +28,7 @@
 ├── styles.css                  # 모바일 우선 스타일
 ├── app.js                      # deals.json 로드·필터·검색·정렬·렌더링
 ├── data/deals.json             # 수집된 상품 데이터 (자동 생성)
+├── data/top5.json              # 오늘 진짜 싼 TOP 5 (수동 교차 검증, 자동 갱신에서 보존)
 ├── assets/                     # OG 이미지, 파비콘
 ├── scripts/fetch_deals.py      # 쿠팡 파트너스 Open API 수집 스크립트
 ├── .github/workflows/update-deals.yml  # 하루 3회 자동 갱신 워크플로
@@ -34,6 +36,13 @@
 ├── sitemap.xml
 └── .nojekyll                   # GitHub Pages에서 Jekyll 처리 비활성화
 ```
+
+## 오늘 진짜 싼 TOP 5 (`data/top5.json`)
+
+- `data/top5.json`은 `deals.json`과 별도 파일로 두어, 하루 3회 `deals.json`이 자동 갱신되어도 검증된 TOP 5 근거가 덮어쓰이지 않습니다.
+- 각 항목 구성: `rank`, `productId`, `name`, `option`, `category`, `image`, `url`(공식 파트너스 링크), `price`(와우회원가), `regularPrice`(일반회원가), `unitPrice`, `compare`/`compareSub`(교차 검증 비교 문구), `evidence`(출처 라벨·URL), `verifiedAtLabel`
+- 원칙: 쿠팡 API에 없는 정가·할인율을 지어내지 않고, 당일 실제로 확인된 가격·비교 근거만 적습니다. `deals.json`이 갱신되면 TOP 5의 가격·품절 여부는 쿠팡에서 다시 확인해 `top5.json`을 수동으로 갱신합니다.
+- `app.js`는 `data/top5.json`을 별도로 불러와 섹션을 그리고, 파일이 없거나 비어 있으면 섹션을 숨깁니다.
 
 ## 로컬 미리보기
 

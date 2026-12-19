@@ -25,6 +25,11 @@
     loadError: $('#loadError'),
     disclaimer: $('#disclaimer'),
     year: $('#year'),
+    top5: $('#top5'),
+    top5Grid: $('#top5Grid'),
+    top5Desc: $('#top5Desc'),
+    top5Verified: $('#top5Verified'),
+    top5Note: $('#top5Note'),
   };
 
   const HTML_ESCAPES = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
@@ -143,6 +148,70 @@
       `<a class="card-cta" href="${escapeHtml(url)}" target="_blank" rel="noopener sponsored">쿠팡에서 보기 <span aria-hidden="true">↗</span></a>` +
       `</div></article>`
     );
+  }
+
+  /* ---------- 오늘 진짜 싼 TOP 5 (data/top5.json) ---------- */
+  function top5CardHtml(item) {
+    const url = safeHttpUrl(item.url);
+    if (!url) return '';
+    const image = safeHttpUrl(item.image);
+    const name = escapeHtml(item.name);
+    const rank = Number(item.rank) || 0;
+    const option = escapeHtml(item.option || '');
+    const category = escapeHtml(item.category || '');
+    const metaLine = [option, category].filter(Boolean).join(' · ');
+    const subParts = [];
+    if (item.regularPrice) subParts.push(`일반 ${formatWon(item.regularPrice)}원`);
+    if (item.unitPrice) subParts.push(escapeHtml(item.unitPrice));
+    const subLine = subParts.join(' · ');
+    const compare = escapeHtml(item.compare || '');
+    const compareSub = escapeHtml(item.compareSub || '');
+    const evidence = (Array.isArray(item.evidence) ? item.evidence : []).map((s) => {
+      const label = escapeHtml((s && s.label) || '');
+      const href = s ? safeHttpUrl(s.url) : '';
+      return href ? `<a href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer">${label}</a>` : label;
+    }).filter(Boolean).join(' · ');
+
+    const imgTag = image
+      ? `<img src="${escapeHtml(image)}" alt="${name}" loading="eager" decoding="async" referrerpolicy="no-referrer" onerror="this.style.display='none'">`
+      : '';
+
+    return (
+      `<article class="top5-card" data-rank="${rank}">` +
+      `<a class="top5-thumb" href="${escapeHtml(url)}" target="_blank" rel="noopener sponsored" aria-label="${name} 쿠팡에서 보기">` +
+      `<span class="top5-rank" aria-label="${rank}위">#${rank}</span>` +
+      imgTag +
+      `</a>` +
+      `<div class="top5-body">` +
+      (metaLine ? `<p class="top5-option">${metaLine}</p>` : '') +
+      `<h3 class="top5-name">${name}</h3>` +
+      `<p class="top5-price"><span class="top5-wow">와우가</span><span class="top5-amount">${formatWon(item.price)}</span><span class="won">원</span></p>` +
+      (subLine ? `<p class="top5-sub">${subLine}</p>` : '') +
+      (compare ? `<p class="top5-compare">${compare}</p>` : '') +
+      (compareSub ? `<p class="top5-compare-sub">${compareSub}</p>` : '') +
+      (evidence ? `<p class="top5-evidence">근거: ${evidence}</p>` : '') +
+      `<a class="top5-cta" href="${escapeHtml(url)}" target="_blank" rel="noopener sponsored">쿠팡에서 보기 <span aria-hidden="true">↗</span></a>` +
+      `</div></article>`
+    );
+  }
+
+  async function loadTop5() {
+    if (!els.top5 || !els.top5Grid) return;
+    try {
+      const res = await fetch('data/top5.json', { cache: 'no-store' });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const payload = await res.json();
+      const items = (Array.isArray(payload.items) ? payload.items : []).slice().sort((a, b) => (a.rank || 0) - (b.rank || 0));
+      const html = items.map(top5CardHtml).filter(Boolean).join('');
+      if (!html) return;
+      els.top5Grid.innerHTML = html;
+      if (els.top5Desc) els.top5Desc.textContent = payload.subtitle || '';
+      if (els.top5Verified) els.top5Verified.textContent = payload.verifiedAtLabel ? `${payload.verifiedAtLabel} 검증` : '오늘 검증';
+      if (els.top5Note) els.top5Note.textContent = [payload.disclaimer, payload.note].filter(Boolean).join(' ');
+      els.top5.hidden = false;
+    } catch (err) {
+      console.warn('top5 load failed', err);
+    }
   }
 
   function activeTabLabel() {
@@ -282,4 +351,5 @@
   window.addEventListener('resize', updatePlaceholder);
   bindEvents();
   load();
+  loadTop5();
 })();
