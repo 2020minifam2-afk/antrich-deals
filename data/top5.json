@@ -1,106 +1,136 @@
 {
  "title": "오늘 진짜 싼 TOP 5",
- "date": "2026-12-20",
- "verifiedAt": "2026-12-20T08:27:00+09:00",
- "verifiedAtLabel": "2026-12-20 08:27 (KST)",
- "subtitle": "오늘(12/20) 쿠팡 골드박스 가운데 이전 특가·오픈마켓 최저가와 교차 검증한 5개",
- "note": "가격은 2026-12-20 오전 확인 기준이며 골드박스는 당일 24:00에 마감됩니다. 와우회원가는 쿠팡 와우 멤버십 기준이고, 비교 가격은 확인 시점의 판매가로 이후 달라질 수 있습니다.",
+ "date": "2026-12-21",
+ "verifiedAt": "2026-12-21T07:35:00+09:00",
+ "verifiedAtLabel": "2026-12-21 07:35 (KST)",
+ "subtitle": "오늘(12/21) 쿠팡 골드박스 가운데 이전 특가·오픈마켓 최저가와 교차 검증한 5개",
+ "note": "가격은 2026-12-21 오전 확인 기준이며 골드박스는 당일 24:00에 마감됩니다. 와우회원가는 쿠팡 와우 멤버십 기준이고, 비교 가격은 확인 시점의 판매가로 이후 달라질 수 있습니다.",
  "disclaimer": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "items": [
   {
    "rank": 1,
-   "productId": "8157269016",
-   "name": "평창수 무라벨 생수",
-   "option": "2L × 24병",
+   "productId": "6979534638",
+   "name": "하이뮨 프로틴 밸런스 액티브 오리지널",
+   "option": "250ml × 18개",
    "category": "식품",
-   "image": "https://image8.coupangcdn.com/image/retail/images/459497738488671-4b23932d-51a4-449e-a8d8-548412b51aae.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF0836049&subid=antrichweb&pageKey=8157269016&itemId=7505540773&vendorItemId=86495568265&traceid=V0-143-001a4f06029965eb&pt=0&slot=22",
-   "price": 13090,
-   "regularPrice": 13920,
-   "unitPrice": "1병 545원",
-   "compare": "직전 골드박스 5회 16,900원대 → 오늘 13,090원",
-   "compareSub": "오픈마켓 배송비 포함 최저 15,250원보다 2,160원 저렴",
+   "image": "https://img4a.coupangcdn.com/image/retail/images/93573224814735-ea8cd318-f77d-43bd-957b-62d4fcd7b4b0.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF0836049&subid=antrichweb&pageKey=6979534638&itemId=15078790606&vendorItemId=82300980388&traceid=V0-143-fcc756c5ba033147&pt=0&slot=2",
+   "price": 23240,
+   "regularPrice": 28000,
+   "unitPrice": "1팩 1,291원",
+   "compare": "골드박스 13회 등장 중 역대 최저 와우가 · 일반가 28,000원도 역대 최저",
+   "compareSub": "오픈마켓 최저 티에스shop 24,990원(+배송비 2,770원)보다 1,750원 저렴 · 와우회원 17% 할인",
    "evidence": [
-    { "label": "골드박스 투데이", "url": "https://goldbox.today/products/9425" },
-    { "label": "에누리", "url": "https://price.enuri.com/catalog/70043526" }
+    {
+     "label": "골드박스 투데이",
+     "url": "https://goldbox.today/products/8228"
+    },
+    {
+     "label": "로켓트루",
+     "url": "https://rockettrue.com/deal/6979534638/"
+    }
    ],
-   "verifiedAtLabel": "2026-12-20 07:20 (KST)"
+   "verifiedAtLabel": "2026-12-21 07:35 (KST)"
   },
   {
    "rank": 2,
-   "productId": "8156855844",
-   "name": "크리넥스 4겹 천연펄프 울트라클린 고급롤화장지",
-   "option": "25m × 30롤",
-   "category": "생활용품",
-   "image": "https://image8.coupangcdn.com/image/retail/images/7353963470973-6b9e0e2b-4f02-42ce-8898-63f42a38186b.png",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF0836049&subid=antrichweb&pageKey=8156855844&itemId=23240346231&vendorItemId=90272778976&traceid=V0-143-2d218657604b706a&pt=0&slot=2",
-   "price": 17180,
-   "regularPrice": 22900,
-   "unitPrice": "1롤당 573원",
-   "compare": "골드박스 4회 등장 중 최저가 · 역대 와우 최저 17,170원과 10원 차이",
-   "compareSub": "일반회원가 22,900원도 골드박스 역대 최저",
+   "productId": "320322651",
+   "name": "탐사 해달별 종이컵 185ml",
+   "option": "185ml × 2,000개입",
+   "category": "주방용품",
+   "image": "https://image6.coupangcdn.com/image/retail/images/146939902812484-6e761b86-48ae-43ce-aa78-0c3e4f68eb59.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF0836049&subid=antrichweb&pageKey=320322651&itemId=1094726805&vendorItemId=5613506031&traceid=V0-143-645283cb0765d8ed&pt=0&slot=9",
+   "price": 19990,
+   "regularPrice": 21890,
+   "unitPrice": "1개당 10원",
+   "compare": "골드박스 6회 등장 중 일반·와우 모두 역대 최저가",
+   "compareSub": "정가 34,900원 대비 43% 할인 · 프라이스로그 44일 기록 최저 19,990원",
    "evidence": [
-    { "label": "골드박스 투데이", "url": "https://goldbox.today/products/62421" },
-    { "label": "로우차트", "url": "https://www.lowchart.com/8156855844-23240346231" }
+    {
+     "label": "골드박스 투데이",
+     "url": "https://goldbox.today/products/61608"
+    },
+    {
+     "label": "프라이스로그",
+     "url": "https://prclg.com/product/44e1f336-3278-45a3-a89e-1047c17d7d30"
+    }
    ],
-   "verifiedAtLabel": "2026-12-20 08:27 (KST)"
+   "verifiedAtLabel": "2026-12-21 07:35 (KST)"
   },
   {
    "rank": 3,
-   "productId": "8276935584",
-   "name": "다우니 초고농축 호텔 컬렉션 섬유유연제 미스티크 리필",
-   "option": "4.1L × 1개",
+   "productId": "169280601",
+   "name": "코멧 프리미엄 부드러운 천연펄프 미용티슈",
+   "option": "280매 × 6개",
    "category": "생활용품",
-   "image": "https://image3.coupangcdn.com/image/retail/images/267412639637201-3ba7c867-7a4b-4a16-86ce-79e344486453.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF0836049&subid=antrichweb&pageKey=8276935584&itemId=26576680004&vendorItemId=91817487380&traceid=V0-143-cbe405ecbe3c106f&pt=0&slot=1",
-   "price": 17900,
-   "regularPrice": 20800,
-   "unitPrice": "100ml당 437원",
-   "compare": "골드박스 7회 등장 중 최저가 · 직전 6회 일반가는 21,500~22,850원",
-   "compareSub": "일반회원가 20,800원 기준 역대 최저, 와우회원가 17,900원도 역대 최저와 동일",
+   "image": "https://image13.coupangcdn.com/image/retail/images/77122093013719-70ddfc5b-89ad-4d50-8a88-9736577bbad0.png",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF0836049&subid=antrichweb&pageKey=169280601&itemId=484461399&vendorItemId=4220116837&traceid=V0-143-597e4ce79ba6a82b&pt=0&slot=7",
+   "price": 8470,
+   "regularPrice": 8990,
+   "unitPrice": "1개당 1,412원",
+   "compare": "골드박스 17회 등장 중 일반·와우 모두 역대 최저가",
+   "compareSub": "정가 14,900원 대비 43% 할인 · 직전 골드박스(12/6) 와우가 8,970원보다 500원 저렴",
    "evidence": [
-    { "label": "골드박스 투데이", "url": "https://goldbox.today/products/37487" },
-    { "label": "또비", "url": "https://www.ddobby.best/products/coupang_8276935584-26576680004" }
+    {
+     "label": "골드박스 투데이",
+     "url": "https://goldbox.today/products/19312"
+    },
+    {
+     "label": "로우차트",
+     "url": "https://www.lowchart.com/169280601-484461399"
+    }
    ],
-   "verifiedAtLabel": "2026-12-20 08:27 (KST)"
+   "verifiedAtLabel": "2026-12-21 07:35 (KST)"
   },
   {
    "rank": 4,
-   "productId": "8615421264",
-   "name": "츠바키 프리미엄 볼륨 앤 리페어 샴푸",
-   "option": "450ml × 2개",
-   "category": "뷰티",
-   "image": "https://img2a.coupangcdn.com/image/vendor_inventory/3851/0880fa56b998559f03a97ea7f67645881fe369bc367c5947a674ba313184.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF0836049&subid=antrichweb&pageKey=8615421264&itemId=28094536274&vendorItemId=95050809829&traceid=V0-143-71e4114aca6e6276&pt=0&slot=24",
-   "price": 13820,
-   "regularPrice": 19090,
-   "unitPrice": "100ml당 1,536원",
-   "compare": "오픈마켓 최저 21,920원(450ml 2개)보다 8,100원 저렴",
-   "compareSub": "오늘 골드박스 와우회원가 13,820원 · 일반회원가 19,090원",
+   "productId": "5717449507",
+   "name": "폰타나 나폴리 뽀모도로 토마토 파스타소스",
+   "option": "600g × 3개",
+   "category": "식품",
+   "image": "https://image11.coupangcdn.com/image/retail/images/334017300259802-e5f9899e-8259-4adf-927c-428625b7e813.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF0836049&subid=antrichweb&pageKey=5717449507&itemId=25003839352&vendorItemId=89566640639&traceid=V0-143-cab29db60d3e8994&pt=0&slot=25",
+   "price": 10620,
+   "regularPrice": 12500,
+   "unitPrice": "100g당 590원",
+   "compare": "골드박스 3회 등장 중 최저가 · 정가 29,940원 대비 65% 할인",
+   "compareSub": "다나와 3개 최저 12,500원보다 1,880원 저렴 (1개 최저 5,180원)",
    "evidence": [
-    { "label": "골드박스 투데이", "url": "https://goldbox.today/" },
-    { "label": "에누리", "url": "https://price.enuri.com/catalog/131736533" }
+    {
+     "label": "골드박스 투데이",
+     "url": "https://goldbox.today/products/57182"
+    },
+    {
+     "label": "다나와",
+     "url": "https://prod.danawa.com/info/?pcode=14466857"
+    }
    ],
-   "verifiedAtLabel": "2026-12-20 08:27 (KST)"
+   "verifiedAtLabel": "2026-12-21 07:35 (KST)"
   },
   {
    "rank": 5,
-   "productId": "9795394943",
-   "name": "아르누보 2027 레트로 탁상 달력",
-   "option": "1개 · 18×18cm",
-   "category": "문구/사무용품",
-   "image": "https://img1a.coupangcdn.com/image/retail/images/2026/10/28/15/5/b7e35bb2-3bf2-455b-8bbe-2de886f40e37.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF0836049&subid=antrichweb&pageKey=9795394943&itemId=29329375295&vendorItemId=96243568107&traceid=V0-143-f2667998605ef033&pt=0&slot=11",
-   "price": 3450,
-   "regularPrice": 4320,
-   "unitPrice": "1개당 3,450원",
-   "compare": "오픈마켓 배송비 포함 최저 7,370원 → 일반가도 3,050원, 와우가는 3,920원 저렴",
-   "compareSub": "쿠팡 관측 역대 최저가 4,320원(일반회원가) · 로켓배송 무료", 
+   "productId": "329389373",
+   "name": "아몬드브리즈 언스위트",
+   "option": "190ml × 24개",
+   "category": "식품",
+   "image": "https://img4a.coupangcdn.com/image/retail/images/33739762071374-f0ceb817-af77-422f-999a-d48753efd5ae.png",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF0836049&subid=antrichweb&pageKey=329389373&itemId=9060755624&vendorItemId=3006697064&traceid=V0-143-02fd919c34350b8b&pt=0&slot=8",
+   "price": 14310,
+   "regularPrice": 15900,
+   "unitPrice": "1개당 596원",
+   "compare": "오픈마켓 최저 16,120원(배송비 포함)보다 1,810원 저렴",
+   "compareSub": "정가 26,400원 대비 46% 할인 · 골드박스 12회 중 일반가 최저 15,470원(11/9)에 근접",
    "evidence": [
-    { "label": "에누리", "url": "https://price.enuri.com/catalog/149128332" },
-    { "label": "로우차트", "url": "https://www.lowchart.com/9795394943-29329375295" }
+    {
+     "label": "골드박스 투데이",
+     "url": "https://goldbox.today/products/4110"
+    },
+    {
+     "label": "로켓트루",
+     "url": "https://rockettrue.com/deal/329389373/"
+    }
    ],
-   "verifiedAtLabel": "2026-12-20 08:27 (KST)"
+   "verifiedAtLabel": "2026-12-21 07:35 (KST)"
   }
  ]
 }
