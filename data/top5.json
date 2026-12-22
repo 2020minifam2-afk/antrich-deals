@@ -1,140 +1,152 @@
 {
  "title": "오늘 진짜 싼 TOP 5",
- "date": "2026-12-22",
- "verifiedAt": "2026-12-22T07:36:00+09:00",
- "verifiedAtLabel": "2026-12-22 07:36 (KST)",
- "subtitle": "오늘(12/22) 쿠팡 골드박스 가운데 이전 특가·오픈마켓 최저가와 교차 검증한 5개",
- "note": "가격은 2026-12-22 오전 확인 기준이며 골드박스는 당일 24:00에 마감됩니다. 와우회원가는 쿠팡 와우 멤버십 기준이고, 비교 가격은 확인 시점의 판매가로 이후 달라질 수 있습니다.",
+ "date": "2026-12-23",
+ "verifiedAt": "2026-12-23T07:38:20+09:00",
+ "verifiedAtLabel": "2026-12-23 07:38 (KST)",
+ "subtitle": "오늘(12/23) 쿠팡 골드박스 가운데 이전 특가·오픈마켓 최저가와 교차 검증한 5개",
+ "note": "가격은 2026-12-23 오전 확인 기준이며 골드박스는 당일 24:00에 마감됩니다. 와우회원가는 쿠팡 와우 멤버십 기준이고, 비교 가격은 확인 시점의 판매가로 이후 달라질 수 있습니다.",
  "disclaimer": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "items": [
   {
    "rank": 1,
-   "productId": "7107842144",
-   "name": "웅진빅토리아 더 빅토리아 플레인 탄산수",
-   "option": "500ml × 20개",
-   "category": "식품",
-   "image": "https://img3a.coupangcdn.com/image/1025_amir_coupang_oct_80k/e549/f08adff32d07619eec4befc1e1f81d88ebceaa5a57ceec7b20577963ffa9.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF0836049&subid=antrichweb&pageKey=7107842144&itemId=17759961303&vendorItemId=3008867464&traceid=V0-143-125e0b69d255569b&pt=0&slot=15",
-   "price": 8530,
-   "regularPrice": 10800,
-   "unitPrice": "1병 427원",
-   "compare": "골드박스 14회 등장 중 역대 2번째 최저가 · 누적 평균 10,571원 대비 19% 저렴",
-   "compareSub": "정가 20,000원 대비 57% 할인 · 오픈마켓 통합 최저가 9,900원(114곳, 무료배송)보다 1,370원 저렴 · 역대 최저 8,320원(11/25)",
+   "productId": "8330725092",
+   "name": "에스트라 아토베리어365 크림 플러스",
+   "option": "90ml × 1개",
+   "category": "뷰티",
+   "image": "https://image3.coupangcdn.com/image/retail/images/955083884438865-364ff482-1d92-43b5-b230-a8f3aea794d3.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF0836049&subid=antrichweb&pageKey=8330725092&itemId=23021736099&vendorItemId=79923886105&traceid=V0-143-27817cae80fe9bc8&pt=0&slot=8",
+   "price": 27400,
+   "regularPrice": 27900,
+   "unitPrice": "10ml당 3,044원",
+   "compare": "골드박스 21회 등장 중 역대 최저(27,180원)에 근접 · 3개월 평균 31,496원 대비 13% 저렴",
+   "compareSub": "정가 38,500원 대비 27% 할인 · 에누리 배송비 포함 최저 34,740원보다 7,340원 저렴 · 와우 최저 기록은 25,390원(4/6)",
    "evidence": [
     {
-     "label": "로켓트루",
-     "url": "https://rockettrue.com/deal/7107842144/"
+     "label": "골드박스 투데이",
+     "url": "https://goldbox.today/products/7161"
     },
     {
-     "label": "골드박스 투데이",
-     "url": "https://goldbox.today/products/7647"
+     "label": "에누리",
+     "url": "https://price.enuri.com/catalog/80616110"
+    },
+    {
+     "label": "랭킹박스",
+     "url": "https://rankingbox.kr/products/8330725092"
     }
    ],
-   "verifiedAtLabel": "2026-12-22 07:36 (KST)"
+   "verifiedAtLabel": "2026-12-23 07:38 (KST)"
   },
   {
    "rank": 2,
-   "productId": "7310929139",
-   "name": "코카콜라 오리지널 무라벨",
-   "option": "370ml × 24개",
+   "productId": "4744789493",
+   "name": "스윗토 스테비아 대추방울토마토",
+   "option": "1.2kg × 1팩",
    "category": "식품",
-   "image": "https://image3.coupangcdn.com/image/retail/images/72119462392276-8286be46-3169-42fe-b0a7-b401f4170aac.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF0836049&subid=antrichweb&pageKey=7310929139&itemId=25822417217&vendorItemId=88377301380&traceid=V0-143-3a54baae134bf519&pt=0&slot=3",
-   "price": 16990,
-   "regularPrice": 20710,
-   "unitPrice": "1병 708원",
-   "compare": "골드박스 13회 등장 중 일반회원가 역대 최저 · 정가 28,600원 대비 41% 할인",
-   "compareSub": "11번가 20,500원보다 3,510원 저렴 · 와우회원가 최저 기록 16,850원(12/2) 다음 최저가",
+   "image": "https://image9.coupangcdn.com/image/retail/images/625884023263663-67163d4a-0e6b-4d9c-a18c-bf1b61d36821.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF0836049&subid=antrichweb&pageKey=4744789493&itemId=6032995407&vendorItemId=73330579108&traceid=V0-143-2195a851bf0297b4&pt=0&slot=5",
+   "price": 7660,
+   "regularPrice": 7660,
+   "unitPrice": "100g당 638원",
+   "compare": "골드박스 14회 등장 중 역대 최저가 · 정가 23,900원 대비 68% 할인",
+   "compareSub": "88일 추적 평균 11,133원 대비 31% 저렴 · 직전 골드박스(12/8) 9,270원보다 1,610원 저렴 · 추적 최저 8,880원보다 1,220원 낮음",
    "evidence": [
     {
-     "label": "랭킹박스",
-     "url": "https://rankingbox.kr/products/7310929139"
-    },
-    {
      "label": "골드박스 투데이",
-     "url": "https://goldbox.today/products/16558"
+     "url": "https://goldbox.today/products/1531"
     },
     {
-     "label": "에누리",
-     "url": "https://price.enuri.com/catalog/78221203"
+     "label": "랭킹박스",
+     "url": "https://rankingbox.kr/products/4744789493"
     }
    ],
-   "verifiedAtLabel": "2026-12-22 07:36 (KST)"
+   "verifiedAtLabel": "2026-12-23 07:38 (KST)"
   },
   {
    "rank": 3,
-   "productId": "9192482733",
-   "name": "해찬들 100% 태양초 알찬 고추장",
-   "option": "2kg × 1개",
-   "category": "식품",
-   "image": "https://img3c.coupangcdn.com/image/retail/images/2026/03/30/10/4/7f1ba9a5-9747-45ef-b81f-26c67a7cd2de.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF0836049&subid=antrichweb&pageKey=9192482733&itemId=28170834231&vendorItemId=95125734818&traceid=V0-143-15a42f7b9998d8b3&pt=0&slot=24",
-   "price": 7400,
-   "regularPrice": 9900,
-   "unitPrice": "100g당 370원",
-   "compare": "골드박스 4회 등장 중 일반·와우 모두 역대 최저가",
-   "compareSub": "정가 25,980원 대비 72% 할인 · 에누리 배송비 포함 최저 10,710원보다 3,310원 저렴",
-   "evidence": [
-    {
-     "label": "골드박스 투데이",
-     "url": "https://goldbox.today/products/35560"
-    },
-    {
-     "label": "에누리",
-     "url": "https://price.enuri.com/catalog/147034477"
-    }
-   ],
-   "verifiedAtLabel": "2026-12-22 07:36 (KST)"
-  },
-  {
-   "rank": 4,
-   "productId": "8769278546",
-   "name": "액츠 멀티 솔루션 실내건조 컴팩트 캡슐세제",
-   "option": "50개입 × 1개",
-   "category": "생활용품",
-   "image": "https://image4.coupangcdn.com/image/retail/images/952398936997772-333c5ca8-68bc-4999-89a1-2d2f38240973.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF0836049&subid=antrichweb&pageKey=8769278546&itemId=25389103426&vendorItemId=92382892496&traceid=V0-143-20ad3e49ace15d2d&pt=0&slot=25",
-   "price": 11920,
-   "regularPrice": 15490,
-   "unitPrice": "1개입당 238원",
-   "compare": "오픈마켓 통합 최저가 17,600원(39곳)보다 5,680원 저렴",
-   "compareSub": "정가 25,900원 대비 54% 할인 · 골드박스 19회 중 와우 최저 9,210원(11/2) 기록",
-   "evidence": [
-    {
-     "label": "로켓트루",
-     "url": "https://rockettrue.com/deal/8769278546/"
-    },
-    {
-     "label": "골드박스 투데이",
-     "url": "https://goldbox.today/products/8801"
-    }
-   ],
-   "verifiedAtLabel": "2026-12-22 07:36 (KST)"
-  },
-  {
-   "rank": 5,
-   "productId": "5047898639",
-   "name": "홈플래닛 25W PPS PD 3.0 초고속 충전기 + CtoC 케이블 1.2m",
-   "option": "화이트 1개",
-   "category": "가전디지털",
-   "image": "https://image12.coupangcdn.com/image/retail/images/264510236792329-3300e234-4214-4851-8b4f-8844ae9b3320.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF0836049&subid=antrichweb&pageKey=5047898639&itemId=6804859657&vendorItemId=74097543659&traceid=V0-143-482c6187a1b37f79&pt=0&slot=18",
-   "price": 5990,
-   "regularPrice": 7000,
-   "unitPrice": "충전기 + 1.2m 케이블 세트",
-   "compare": "골드박스 6회 등장 중 와우회원가 역대 최저 5,990원",
-   "compareSub": "정가 20,000원 대비 70% 할인 · 랭킹박스 추적 100일 평균 7,592원보다 1,602원 저렴",
+   "productId": "8610798007",
+   "name": "센카 퍼펙트 휩 프레시 클렌징 폼",
+   "option": "100g × 3개",
+   "category": "뷰티",
+   "image": "https://image3.coupangcdn.com/image/retail/images/649404505332720-51a60066-9e61-43ac-b120-a1f24ba094c9.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF0836049&subid=antrichweb&pageKey=8610798007&itemId=19459667881&vendorItemId=85656229794&traceid=V0-143-fbbe9c521bb3d5ed&pt=0&slot=2",
+   "price": 14400,
+   "regularPrice": 17900,
+   "unitPrice": "100g당 4,800원",
+   "compare": "골드박스 16회 등장 중 일반·와우 모두 역대 최저가 · 정가 26,400원 대비 45% 할인",
+   "compareSub": "일반회원가 17,900원도 골드박스 역대 최저 · 에누리 무료배송 최저 18,770원보다 4,370원 저렴(와우가 기준)",
    "evidence": [
     {
      "label": "랭킹박스",
-     "url": "https://rankingbox.kr/products/5047898639"
+     "url": "https://rankingbox.kr/products/8610798007"
+    },
+    {
+     "label": "에누리",
+     "url": "https://price.enuri.com/catalog/125367863"
     },
     {
      "label": "골드박스 투데이",
-     "url": "https://goldbox.today/products/63787"
+     "url": "https://goldbox.today/products/1804"
     }
    ],
-   "verifiedAtLabel": "2026-12-22 07:36 (KST)"
+   "verifiedAtLabel": "2026-12-23 07:38 (KST)"
+  },
+  {
+   "rank": 4,
+   "productId": "7614328459",
+   "name": "피죤 초고농축 시그니쳐 섬유유연제 미스틱레인 리필",
+   "option": "1.3L × 2개",
+   "category": "생활용품",
+   "image": "https://image14.coupangcdn.com/image/retail/images/316301593712951-2742fc44-30dc-4f1c-8024-3743fdab9229.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF0836049&subid=antrichweb&pageKey=7614328459&itemId=24132408979&vendorItemId=94855575367&traceid=V0-143-94a75ce500687a86&pt=0&slot=25",
+   "price": 8850,
+   "regularPrice": 11800,
+   "unitPrice": "100ml당 340원",
+   "compare": "골드박스 6회 등장 중 역대 최저가 · 정가 18,900원 대비 53% 할인",
+   "compareSub": "일반회원가 11,800원도 골드박스 역대 최저 · 에누리 무료배송 최저 12,050원보다 3,200원 저렴 · 6회 평균 11,358원 대비 22% 저렴",
+   "evidence": [
+    {
+     "label": "골드박스 투데이",
+     "url": "https://goldbox.today/products/29396"
+    },
+    {
+     "label": "에누리",
+     "url": "https://price.enuri.com/catalog/147051587"
+    },
+    {
+     "label": "로켓트루",
+     "url": "https://rockettrue.com/deal/9331500027/"
+    }
+   ],
+   "verifiedAtLabel": "2026-12-23 07:38 (KST)"
+  },
+  {
+   "rank": 5,
+   "productId": "5890610169",
+   "name": "곰곰 칼집 비엔나 소시지",
+   "option": "1kg × 1개",
+   "category": "식품",
+   "image": "https://image10.coupangcdn.com/image/retail/images/65065126275651-5fdf0681-5555-4ce3-8895-e7e93da45306.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF0836049&subid=antrichweb&pageKey=5890610169&itemId=10357252789&vendorItemId=77639416097&traceid=V0-143-0daa27050d7bb4f9&pt=0&slot=22",
+   "price": 7990,
+   "regularPrice": 8910,
+   "unitPrice": "100g당 799원",
+   "compare": "골드박스 3회 등장 모두 역대 최저가(8,910원) · 와우 7,990원은 역대 최저",
+   "compareSub": "다나와 최저가 8,910원(쿠팡) · 다른 판매처 17,800원보다 9,810원 저렴(와우가 기준)",
+   "evidence": [
+    {
+     "label": "골드박스 투데이",
+     "url": "https://goldbox.today/products/69617"
+    },
+    {
+     "label": "랭킹박스",
+     "url": "https://rankingbox.kr/products/5890610169"
+    },
+    {
+     "label": "다나와",
+     "url": "https://prod.danawa.com/info/?pcode=27948833"
+    }
+   ],
+   "verifiedAtLabel": "2026-12-23 07:38 (KST)"
   }
  ]
 }
