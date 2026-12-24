@@ -1,160 +1,184 @@
 {
  "title": "오늘 진짜 싼 TOP 5",
- "date": "2026-12-24",
- "verifiedAt": "2026-12-24T07:39:00+09:00",
- "verifiedAtLabel": "2026-12-24 07:39 (KST)",
- "subtitle": "오늘(12/24) 쿠팡 골드박스 가운데 이전 특가·오픈마켓 최저가와 교차 검증한 5개",
- "note": "가격은 2026-12-24 오전 확인 기준이며 골드박스는 당일 24:00에 마감됩니다. 와우회원가는 쿠팡 와우 멤버십 기준이고, 비교 가격은 확인 시점의 판매가로 이후 달라질 수 있습니다.",
+ "date": "2026-12-25",
+ "verifiedAt": "2026-12-25T07:38:00+09:00",
+ "verifiedAtLabel": "2026-12-25 07:38 (KST)",
+ "subtitle": "오늘(12/25) 쿠팡 골드박스 가운데 이전 특가·오픈마켓 최저가와 교차 검증한 5개",
+ "note": "가격은 2026-12-25 오전 확인 기준이며 골드박스는 당일 24:00에 마감됩니다. 와우회원가는 쿠팡 와우 멤버십 기준이고, 비교 가격은 확인 시점의 판매가로 이후 달라질 수 있습니다.",
  "disclaimer": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "items": [
   {
    "rank": 1,
-   "productId": "261192458",
-   "name": "코멧 순백 3겹 라벤더 바닐라 롤화장지",
-   "option": "30m × 30롤 × 2팩 (60롤)",
-   "category": "생활용품",
-   "image": "https://img4a.coupangcdn.com/image/retail/images/101541717288379-1e216573-e4d2-492f-af77-61c51d2f198b.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF0836049&subid=antrichweb&pageKey=261192458&itemId=7633145557&vendorItemId=74924265429&traceid=V0-143-5875e3f7a89a609b&pt=0&slot=1",
-   "price": 20770,
-   "regularPrice": 21770,
-   "unitPrice": "롤당 346원",
-   "compare": "골드박스 23회 등장 중 일반·와우 모두 역대 최저가 · 정가 39,900원 대비 48% 할인",
-   "compareSub": "3개월 골드박스 평균 21,988원 대비 218원 저렴 · 다나와 최저가 21,770원(쿠팡) · 11번가 27,990원(배송비 포함)보다 와우가 기준 7,220원 저렴",
+   "productId": "185917305",
+   "name": "곰곰 김치볶음밥 (냉동)",
+   "option": "300g × 6개 (1.8kg)",
+   "category": "로켓프레시",
+   "image": "https://image7.coupangcdn.com/image/retail/images/1061357066466926-e012b7a0-a166-4a0c-8420-b64709cedf80.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF0836049&subid=antrichweb&pageKey=185917305&itemId=531676761&vendorItemId=5016417157&traceid=V0-143-dd0eeef1c9519f2f&pt=0&slot=5",
+   "price": 10590,
+   "regularPrice": 11090,
+   "unitPrice": "100g당 588원",
+   "compare": "정가 15,290원 대비 31% 할인 · 골드박스 재등장 상품 · 100g당 588원",
+   "compareSub": "에누리 무료배송 최저 19,350원보다 8,760원 저렴 · 다나와 최저가 11,090원(쿠팡) · 이전 골드박스 최저 9,700원(11/15)",
    "evidence": [
     {
      "label": "골드박스 투데이",
-     "url": "https://goldbox.today/products/697"
-    },
-    {
-     "label": "다나와",
-     "url": "https://prod.danawa.com/info/?pcode=12119816"
+     "url": "https://goldbox.today/products/76613"
     },
     {
      "label": "에누리",
-     "url": "https://price.enuri.com/catalog/65609769"
+     "url": "https://price.enuri.com/catalog/36130172"
+    },
+    {
+     "label": "다나와",
+     "url": "https://prod.danawa.com/info/?pcode=27478793"
+    },
+    {
+     "label": "로켓트루",
+     "url": "https://rockettrue.com/deal/185917305/"
     },
     {
      "label": "랭킹박스",
-     "url": "https://rankingbox.kr/products/261192458"
+     "url": "https://rankingbox.kr/products/185917305"
     }
    ],
-   "verifiedAtLabel": "2026-12-24 07:39 (KST)"
+   "verifiedAtLabel": "2026-12-25 07:38 (KST)"
   },
   {
    "rank": 2,
-   "productId": "7105319153",
-   "name": "듀라셀 오리지널 알카라인 AA 건전지 20p + AAA 건전지 20p",
-   "option": "AA 20p + AAA 20p (40개입)",
+   "productId": "6631315054",
+   "name": "탐사 주방세제 리필",
+   "option": "2L × 3개 (6L)",
    "category": "생활용품",
-   "image": "https://img5c.coupangcdn.com/image/vendor_inventory/image_audit/prod/8b803475-3309-4dbd-94e1-16691a830849_fixing_v2.png",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF0836049&subid=antrichweb&pageKey=7105319153&itemId=17746821758&vendorItemId=3929983154&traceid=V0-143-b5532e09e70419d5&pt=0&slot=18",
-   "price": 20230,
-   "regularPrice": 28900,
-   "unitPrice": "개당 506원",
-   "compare": "골드박스 26회 등장 · 와우 20,230원은 11/9·11/24·12/9와 같은 최저 와우가 구간 · 정가 38,640원 대비 48% 할인",
-   "compareSub": "와우 20,230원은 3개월 일반가 평균 28,010원 대비 7,780원(28%) 저렴 · 에누리 오픈마켓 오리지널 벌크형(AA20+AAA20) 배송비 포함 21,080원보다 850원 저렴 · 와우 역대 최저는 18,830원(4/13)",
+   "image": "https://img3a.coupangcdn.com/image/1025_amir_coupang_oct_80k/7169/cf8f3d25adc880c05a5d5a4028a070da5f8dd8e0bbb6311a75033ad35427.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF0836049&subid=antrichweb&pageKey=6631315054&itemId=15118303556&vendorItemId=82340067621&traceid=V0-143-668cecfe38e3908a&pt=0&slot=8",
+   "price": 8990,
+   "regularPrice": 9990,
+   "unitPrice": "100ml당 150원",
+   "compare": "정가 12,850원 대비 30% 할인 · 골드박스 재등장 상품 · 100ml당 150원",
+   "compareSub": "네이버 최저가 12,400원(배송비 3,500원 포함, 29곳)보다 3,410원 저렴 · 이전 골드박스 최저 8,130원(10/28)",
    "evidence": [
     {
      "label": "골드박스 투데이",
-     "url": "https://goldbox.today/products/7344"
+     "url": "https://goldbox.today/products/48808"
+    },
+    {
+     "label": "로켓트루",
+     "url": "https://rockettrue.com/deal/6631315054/"
+    },
+    {
+     "label": "로우차트",
+     "url": "https://www.lowchart.com/6631315054-15118303556"
     },
     {
      "label": "랭킹박스",
-     "url": "https://rankingbox.kr/products/7105319153"
-    },
-    {
-     "label": "에누리",
-     "url": "https://price.enuri.com/catalog/117987910"
+     "url": "https://rankingbox.kr/products/6631315054"
     }
    ],
-   "verifiedAtLabel": "2026-12-24 07:39 (KST)"
+   "verifiedAtLabel": "2026-12-25 07:38 (KST)"
   },
   {
    "rank": 3,
-   "productId": "315035808",
-   "name": "탐사 락스",
-   "option": "2L × 6개",
-   "category": "생활용품",
-   "image": "https://image6.coupangcdn.com/image/retail/images/168251971942498-6a0bfd3f-f3b3-41cf-8dfa-c4943e13a3cd.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF0836049&subid=antrichweb&pageKey=315035808&itemId=1001025618&vendorItemId=5429699959&traceid=V0-143-256dc2a5b321e10b&pt=0&slot=10",
-   "price": 8990,
-   "regularPrice": 9990,
-   "unitPrice": "100ml당 75원",
-   "compare": "골드박스 18회 등장 중 일반·와우 모두 역대 최저가 · 정가 13,900원 대비 35% 할인",
-   "compareSub": "3개월 골드박스 평균 10,814원 대비 와우가 1,824원 저렴 · 에누리 오픈마켓 무료배송 최저 16,630원보다 와우가 기준 7,640원 저렴",
+   "productId": "8609383737",
+   "name": "씨그램 레몬 무라벨",
+   "option": "350ml × 24개",
+   "category": "식품",
+   "image": "https://image9.coupangcdn.com/image/vendor_inventory/4b4b/f778aed46c3b77d9d1a8393227a39479289394c36277675afa9577cea01b.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF0836049&subid=antrichweb&pageKey=8609383737&itemId=24969418996&vendorItemId=91587649353&traceid=V0-143-4883e62992b88f9c&pt=0&slot=23",
+   "price": 10010,
+   "regularPrice": 13350,
+   "unitPrice": "100ml당 119원",
+   "compare": "정가 15,300원 대비 35% 할인 · 골드박스 6회 등장 · 3개월 골드박스 평균 13,729원 대비 일반가 379원 저렴",
+   "compareSub": "다나와 최저가 13,350원(무료배송)보다 3,340원 저렴 · 네이버 최저가 13,350원(배송비 포함, 250곳)보다 3,340원 저렴 · 와우 최저 9,600원(10/2)",
    "evidence": [
     {
      "label": "골드박스 투데이",
-     "url": "https://goldbox.today/products/16090"
-    },
-    {
-     "label": "에누리",
-     "url": "https://price.enuri.com/catalog/142633807"
+     "url": "https://goldbox.today/products/53781"
     },
     {
      "label": "다나와",
-     "url": "https://prod.danawa.com/info/?pcode=105820862"
+     "url": "https://prod.danawa.com/info/?pcode=16260254"
+    },
+    {
+     "label": "로켓트루",
+     "url": "https://rockettrue.com/deal/8609383737/"
     },
     {
      "label": "랭킹박스",
-     "url": "https://rankingbox.kr/products/315035808"
+     "url": "https://rankingbox.kr/products/8609383737"
     }
    ],
-   "verifiedAtLabel": "2026-12-24 07:39 (KST)"
+   "verifiedAtLabel": "2026-12-25 07:38 (KST)"
   },
   {
    "rank": 4,
-   "productId": "7649617612",
-   "name": "[비건뷰티] 달바 화이트 트러플 로얄 인텐시브 세럼",
-   "option": "160ml × 1개",
-   "category": "뷰티",
-   "image": "https://img3c.coupangcdn.com/image/retail/images/2024/02/26/17/2/782f17f9-a35a-495e-8ad6-2a6bc752c8cc.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF0836049&subid=antrichweb&pageKey=7649617612&itemId=25336139472&vendorItemId=88811848104&traceid=V0-143-ed47317aeff8db62&pt=0&slot=19",
-   "price": 19150,
+   "productId": "8880355026",
+   "name": "오랄비 크로스액션 탁월한 세정력 칫솔",
+   "option": "6개입 × 2개 (12개입)",
+   "category": "생활용품",
+   "image": "https://image13.coupangcdn.com/image/retail/images/30476567875169-ad0d2ce6-4390-46d6-807f-e575018a3999.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF0836049&subid=antrichweb&pageKey=8880355026&itemId=21285100377&vendorItemId=5105412575&traceid=V0-143-5aeccc7798672ff4&pt=0&slot=15",
+   "price": 15990,
    "regularPrice": 19900,
-   "unitPrice": "10ml당 1,197원",
-   "compare": "정가 69,000원 대비 72% 할인 · 골드박스 첫 등장 · 와우 19,150원",
-   "compareSub": "네이버 통합 가격비교 최저 23,010원(배송비 920원 포함, 57곳)보다 3,860원(17%) 저렴 · 10ml당 1,197원",
-   "evidence": [
-    {
-     "label": "로켓트루",
-     "url": "https://rockettrue.com/deal/7649617612/"
-    },
-    {
-     "label": "랭킹박스",
-     "url": "https://rankingbox.kr/products/7649617612"
-    }
-   ],
-   "verifiedAtLabel": "2026-12-24 07:39 (KST)"
-  },
-  {
-   "rank": 5,
-   "productId": "1628662667",
-   "name": "하림 닭볶음탕용 (냉장)",
-   "option": "1000g × 1개",
-   "category": "로켓프레시",
-   "image": "https://static.coupangcdn.com/image/retail/images/1833198403156195-870a7688-ae4d-42ad-b32f-f331b254bd9f.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF0836049&subid=antrichweb&pageKey=1628662667&itemId=2778352026&vendorItemId=70768128146&traceid=V0-143-468483cfb7c4b1f9&pt=0&slot=2",
-   "price": 6270,
-   "regularPrice": 7270,
-   "unitPrice": "100g당 627원",
-   "compare": "골드박스 7회 등장 · 와우회원가 6,270원은 골드박스 역대 최저 · 일반가 대비 1,000원 저렴",
-   "compareSub": "일반회원가 7,270원은 3개월 골드박스 평균 7,663원 대비 393원 저렴 · 67일 추적 평균 7,985원 대비 715원 저렴 · 45일 평균 6,900원보다 630원 저렴",
+   "unitPrice": "1개당 1,333원",
+   "compare": "정가 28,500원 대비 44% 할인 · 골드박스 14회 등장 · 14회 평균 행사가 18,650원 대비 2,660원 저렴",
+   "compareSub": "네이버 최저가 16,950원(무료배송, 10곳)보다 960원 저렴 · 1개당 1,333원 · 와우 역대 최저 14,990원(7/3·9/6·10/22) 대비 1,000원",
    "evidence": [
     {
      "label": "골드박스 투데이",
-     "url": "https://goldbox.today/products/49411"
+     "url": "https://goldbox.today/products/9396"
+    },
+    {
+     "label": "로켓트루",
+     "url": "https://rockettrue.com/deal/8880355026/"
     },
     {
      "label": "랭킹박스",
-     "url": "https://rankingbox.kr/products/1628662667"
+     "url": "https://rankingbox.kr/products/8880355026"
     },
     {
-     "label": "꿀딜",
-     "url": "https://honeydeal.ai/product/2NDhwOj"
+     "label": "로우차트",
+     "url": "https://www.lowchart.com/8880355026-21285100377"
     }
    ],
-   "verifiedAtLabel": "2026-12-24 07:39 (KST)"
+   "verifiedAtLabel": "2026-12-25 07:38 (KST)"
+  },
+  {
+   "rank": 5,
+   "productId": "7169787373",
+   "name": "피지오겔 데일리 모이스쳐 테라피 페이셜 로션",
+   "option": "200ml × 1개",
+   "category": "뷰티",
+   "image": "https://image15.coupangcdn.com/image/retail/images/904317074124567-8678f3c3-cd40-4bb9-bf50-34f16d43469f.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF0836049&subid=antrichweb&pageKey=7169787373&itemId=24905247502&vendorItemId=3001313444&traceid=V0-143-c67474237df7e452&pt=0&slot=24",
+   "price": 17900,
+   "regularPrice": 19870,
+   "unitPrice": "10ml당 895원",
+   "compare": "정가 35,000원 대비 49% 할인 · 60일 최저가 · 골드박스 7회 등장",
+   "compareSub": "60일 평균 19,612원 대비 1,712원 저렴 · 에누리 배송비 포함 최저 20,580원보다 2,680원 저렴 · 네이버 최저가 17,400원보다 500원 높음",
+   "evidence": [
+    {
+     "label": "골드박스 투데이",
+     "url": "https://goldbox.today/products/28278"
+    },
+    {
+     "label": "폴센트",
+     "url": "https://fallcent.com/product/gOwjTaTjBJ9CVbLo017lfthYkQqxuNeW/"
+    },
+    {
+     "label": "에누리",
+     "url": "https://price.enuri.com/catalog/12488705"
+    },
+    {
+     "label": "로켓트루",
+     "url": "https://rockettrue.com/deal/7169787373/"
+    },
+    {
+     "label": "랭킹박스",
+     "url": "https://rankingbox.kr/products/7169787373"
+    }
+   ],
+   "verifiedAtLabel": "2026-12-25 07:38 (KST)"
   }
  ]
 }
