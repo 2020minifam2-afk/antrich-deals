@@ -1,184 +1,192 @@
 {
  "title": "오늘 진짜 싼 TOP 5",
- "date": "2026-12-27",
- "verifiedAt": "2026-12-27T07:40:00+09:00",
- "verifiedAtLabel": "2026-12-27 07:40 (KST)",
- "subtitle": "오늘(12/27) 쿠팡 골드박스 가운데 오픈마켓 최저가와 교차 검증한 5개",
- "note": "가격은 2026-12-27 오전 확인 기준이며 골드박스는 당일 24:00에 마감됩니다. 와우회원가는 쿠팡 와우 멤버십 기준이고, 비교 가격은 확인 시점의 판매가로 이후 달라질 수 있습니다.",
+ "date": "2026-12-28",
+ "verifiedAt": "2026-12-28T07:45:00+09:00",
+ "verifiedAtLabel": "2026-12-28 07:45 (KST)",
+ "subtitle": "오늘(12/28) 쿠팡 골드박스 가운데 오픈마켓 최저가와 교차 검증한 5개",
+ "note": "가격은 2026-12-28 오전 확인 기준이며 골드박스는 당일 24:00에 마감됩니다. 와우회원가는 쿠팡 와우 멤버십 기준이고, 비교 가격은 확인 시점의 판매가로 이후 달라질 수 있습니다.",
  "disclaimer": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "items": [
   {
    "rank": 1,
-   "productId": "8157283424",
-   "name": "토레타 이온음료",
-   "option": "500ml × 24개",
-   "category": "식품",
-   "image": "https://img3c.coupangcdn.com/image/retail/images/53158642294149-baf9d69b-61bb-40ce-a08d-49c2b34cd82b.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF0836049&subid=antrichweb&pageKey=8157283424&itemId=19803778576&vendorItemId=3028453394&traceid=V0-143-f59321b52ca90de8&pt=0&slot=10",
-   "price": 15670,
-   "regularPrice": 18880,
-   "unitPrice": "1병당 653원",
-   "compare": "정가 24,200원 대비 35% 할인 · 오픈마켓 최저보다 4,730원 저렴 · 1병당 653원",
-   "compareSub": "에누리·다나와 최저 17,400원(G마켓, 배송비 3,000원 별도 → 합계 20,400원)보다 4,730원 저렴 · 올리브영 22,240원(무료배송)보다 6,570원 저렴 · 골드박스 16회 등장, 와우 역대 최저 13,490원(8/13)보다는 2,180원 높음",
+   "productId": "6570687310",
+   "name": "깨끗한나라 순수 시그니처 천연펄프 3겹 롤화장지",
+   "option": "27m × 30개입",
+   "category": "생활용품",
+   "image": "https://img2c.coupangcdn.com/image/retail/images/100331567406296-fdc28fdd-a68f-415e-bb71-b5d79cf89c32.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF0836049&subid=antrichweb&pageKey=6570687310&itemId=17553901185&vendorItemId=76365551329&traceid=V0-143-bcbb48c13b8cbee8&pt=0&slot=1",
+   "price": 13100,
+   "regularPrice": 17900,
+   "unitPrice": "1롤당 437원",
+   "compare": "정가 27,900원 대비 53% 할인 · 골드박스 23회 등장 · 1롤당 437원",
+   "compareSub": "네이버 최저 16,900원보다 3,800원 저렴 · 에누리 무료배송 최저 17,820원(11번가)보다 4,720원 저렴 · 다나와 최저 G마켓 16,690원은 배송비 3,000원 별도(합계 19,690원) · 로켓트루 추적 평균 15,425원보다 15% 저렴 · 단 일반회원가 17,900원은 역대 일반 최저 14,900원보다 높고, 와우 기준 역대 최저 12,030원(4/13)보다 1,070원 높음",
    "evidence": [
     {
      "label": "골드박스 투데이",
-     "url": "https://goldbox.today/products/19455"
+     "url": "https://goldbox.today/products/6303"
     },
     {
-     "label": "에누리",
-     "url": "https://price.enuri.com/catalog/13507800"
+     "label": "로켓트루",
+     "url": "https://rockettrue.com/deal/6570687310/"
     },
     {
      "label": "다나와",
-     "url": "https://prod.danawa.com/info/?pcode=4305226"
+     "url": "https://prod.danawa.com/info/?pcode=17691065"
     },
     {
-     "label": "4UPrice",
-     "url": "https://www.4uprice.com/products/p-8157283424"
+     "label": "에누리",
+     "url": "https://price.enuri.com/catalog/32903595"
     }
    ],
-   "verifiedAtLabel": "2026-12-27 07:40 (KST)"
+   "verifiedAtLabel": "2026-12-28 07:45 (KST)"
   },
   {
    "rank": 2,
-   "productId": "8260013874",
-   "name": "꿀이구마 찹쌀 약과",
-   "option": "1.2kg × 1개",
+   "productId": "7168704316",
+   "name": "파워에이드 제로",
+   "option": "600ml × 20개",
    "category": "식품",
-   "image": "https://img1c.coupangcdn.com/image/retail/images/71053292304244-9557e113-19e0-4643-beab-553f03026059.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF0836049&subid=antrichweb&pageKey=8260013874&itemId=23793787013&vendorItemId=91133982363&traceid=V0-143-3fda4c4ed64be5a3&pt=0&slot=21",
-   "price": 10960,
-   "regularPrice": 12900,
-   "unitPrice": "10g당 91원",
-   "compare": "와우회원 15% 할인 · 골드박스 5회 등장 · 와우가 역대 최저 10,960원 · 10g당 91원",
-   "compareSub": "에누리·다나와 최저 19,060원(G마켓, 배송비 3,000원 별도 → 합계 22,060원)보다 11,100원 저렴 · 11번가 25,000원·옥션 27,400원 · 단 일반회원가 12,900원은 골드박스 역대 일반 최저 11,900원(2025-12-08)보다 1,000원 높음",
+   "image": "https://image7.coupangcdn.com/image/retail/images/5393230486688-34423626-75ea-47f7-b83c-bd0f3ca24d99.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF0836049&subid=antrichweb&pageKey=7168704316&itemId=15509101&vendorItemId=90861125615&traceid=V0-143-322ca15e5540b494&pt=0&slot=2",
+   "price": 14890,
+   "regularPrice": 19600,
+   "unitPrice": "1병당 745원",
+   "compare": "정가 29,400원 대비 49% 할인 · 골드박스 13회 등장 · 1병당 745원",
+   "compareSub": "에누리 배송비 포함 최저 19,140원(무료배송)보다 4,250원 저렴 · 네이버 최저 19,750원(배송비 포함)보다 4,860원 저렴 · 다나와 최저 16,850원(드링킹덤)은 배송비 3,000원 별도(합계 19,850원) · 로켓트루 추적 3회 중 최저·평균 14,923원보다 33원 저렴 · 단 와우 역대 최저 14,530원(8/23)보다 360원 높고, 일반회원가 19,600원은 역대 일반 최저 18,740원(6/12)보다 860원 높음",
    "evidence": [
     {
      "label": "골드박스 투데이",
-     "url": "https://goldbox.today/products/6687"
-    },
-    {
-     "label": "다나와",
-     "url": "https://prod.danawa.com/info/?pcode=74481845"
-    },
-    {
-     "label": "에누리",
-     "url": "https://price.enuri.com/catalog/131317964"
-    },
-    {
-     "label": "굿Buy",
-     "url": "https://goodbuy.im/product/183180"
-    },
-    {
-     "label": "타이밍",
-     "url": "https://timing.im/product/sAPGTxor7rWKuaS3e3Gv_gN-Boxt9EptAKI5kJ0gT_4"
-    }
-   ],
-   "verifiedAtLabel": "2026-12-27 07:40 (KST)"
-  },
-  {
-   "rank": 3,
-   "productId": "6101296191",
-   "name": "라비킷 코트너 건조기시트 섬유유연제 비누향 본품",
-   "option": "40개입 × 1개",
-   "category": "생활용품",
-   "image": "https://image9.coupangcdn.com/image/retail/images/2074863779636-7fcae98d-95bb-46b3-9a5b-28d94494e13b.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF0836049&subid=antrichweb&pageKey=6101296191&itemId=11435479204&vendorItemId=83043946697&traceid=V0-143-4c0d10fbf619c65c&pt=0&slot=27",
-   "price": 14800,
-   "regularPrice": 18500,
-   "unitPrice": "1매당 370원",
-   "compare": "정가 33,000원 대비 55% 할인 · 골드박스 14회 등장 · 와우가 역대 최저 14,800원 · 1매당 370원",
-   "compareSub": "에누리 최저 25,380원(무료배송)보다 10,580원 저렴 · 네이버 최저 21,500원(배송비 포함)보다 6,700원 저렴 · 폴센트 60일 평균 18,277원보다 3,477원 저렴 · 단 일반회원가 18,500원은 골드박스 역대 일반 최저 18,000원(6/1)보다 500원 높음",
-   "evidence": [
-    {
-     "label": "골드박스 투데이",
-     "url": "https://goldbox.today/products/1860"
-    },
-    {
-     "label": "폴센트",
-     "url": "https://fallcent.com/product/u1AxOIJeSCHrB4Yj1PKdUng2O3oXshLx/"
+     "url": "https://goldbox.today/products/21799"
     },
     {
      "label": "로켓트루",
-     "url": "https://rockettrue.com/deal/6101296191/"
+     "url": "https://rockettrue.com/deal/7168704316/"
+    },
+    {
+     "label": "다나와",
+     "url": "https://prod.danawa.com/info/?pcode=4196628"
     },
     {
      "label": "에누리",
-     "url": "https://price.enuri.com/catalog/101706980"
+     "url": "https://price.enuri.com/catalog/101834413"
     },
     {
      "label": "로우차트",
-     "url": "https://www.lowchart.com/6101296191-11435479204"
+     "url": "https://www.lowchart.com/7168704316-15509101"
     }
    ],
-   "verifiedAtLabel": "2026-12-27 07:40 (KST)"
+   "verifiedAtLabel": "2026-12-28 07:45 (KST)"
   },
   {
-   "rank": 4,
-   "productId": "7778899675",
-   "name": "립톤 아이스티 믹스 복숭아맛",
-   "option": "1.5kg × 1개",
-   "category": "식품",
-   "image": "https://img4a.coupangcdn.com/image/1025_amir_coupang_oct_80k/b702/fee9e1deef97ebcb91591599f9e7f2748a0f694fbac0d993e07b4dd615ca.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF0836049&subid=antrichweb&pageKey=7778899675&itemId=15996113423&vendorItemId=90043575627&traceid=V0-143-7f0093a8eb97ef17&pt=0&slot=13",
-   "price": 10450,
-   "regularPrice": 11620,
-   "unitPrice": "10g당 70원",
-   "compare": "정가 22,900원 대비 54% 할인 · 골드박스 21회 등장 · 일반·와우 모두 역대 최저 · 10g당 70원",
-   "compareSub": "다나와 오픈마켓 최저 13,410원(G마켓 무료배송)보다 2,960원 저렴 · 네이버 최저 12,880원(배송비 포함, 357곳)보다 2,430원 저렴 · 쿠팡 일반가 11,620원보다 1,170원 저렴 · 로켓트루 추적 최저 8,500원보다는 높음",
+   "rank": 3,
+   "productId": "1703093047",
+   "name": "스너글 초고농축 섬유유연제 오리지널 허거블 코튼 본품",
+   "option": "2L × 1개",
+   "category": "생활용품",
+   "image": "https://img3c.coupangcdn.com/image/vendor_inventory/0033/a0f58907f610fd54cfd293ece2db859ba6391a3702944607f8900943c77f.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF0836049&subid=antrichweb&pageKey=1703093047&itemId=17317094649&vendorItemId=91151314384&traceid=V0-143-bcbab910713e5773&pt=0&slot=4",
+   "price": 8320,
+   "regularPrice": 10320,
+   "unitPrice": "100ml당 416원",
+   "compare": "정가 18,900원 대비 56% 할인 · 골드박스 13회 등장 · 100ml당 416원",
+   "compareSub": "에누리 무료배송 최저 11,250원보다 2,930원 저렴 · 네이버 최저 11,880원(배송비 포함)보다 3,560원 저렴 · 다나와 최저 10,320원은 쿠팡 일반회원가 · 로켓트루 추적 평균 9,907원보다 16% 저렴 · 단 와우 역대 최저 8,200원(9/16)보다 120원 높고, 프라이스로그 기준 11/12 쿠팡 일반가 7,400원까지 내려간 적 있음",
    "evidence": [
     {
      "label": "골드박스 투데이",
-     "url": "https://goldbox.today/products/2994"
-    },
-    {
-     "label": "다나와",
-     "url": "https://prod.danawa.com/info/?pcode=3178307"
+     "url": "https://goldbox.today/products/8797"
     },
     {
      "label": "로켓트루",
-     "url": "https://rockettrue.com/deal/7778899675/"
-    },
-    {
-     "label": "굿Buy",
-     "url": "https://goodbuy.im/product/3359"
-    }
-   ],
-   "verifiedAtLabel": "2026-12-27 07:40 (KST)"
-  },
-  {
-   "rank": 5,
-   "productId": "4947594003",
-   "name": "필립스 보풀제거기",
-   "option": "GC-026, 블루 × 1개",
-   "category": "가전디지털",
-   "image": "https://image9.coupangcdn.com/image/retail/images/489027555375394-c847365d-ce52-429b-8d27-e734d1a55990.jpg",
-   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF0836049&subid=antrichweb&pageKey=4947594003&itemId=6529631478&vendorItemId=91289787989&traceid=V0-143-4d1a6a1e2c6408dd&pt=0&slot=8",
-   "price": 8390,
-   "regularPrice": 12900,
-   "unitPrice": "1개당 8,390원",
-   "compare": "정가 25,000원 대비 66% 할인 · 골드박스 3회 등장 · 와우가 역대 최저 8,390원 · 1개당 8,390원",
-   "compareSub": "다나와·에누리 최저 10,250원(11번가 무료배송)보다 1,860원 저렴 · 로켓트루 기준 네이버 최저 12,255원보다 3,865원 저렴 · 이전 골드박스 와우가 최저 9,930원(11/2)보다 1,540원 저렴 · 단 쿠팡 일반 판매가가 12/19 9,520원까지 내려간 적 있음",
-   "evidence": [
-    {
-     "label": "골드박스 투데이",
-     "url": "https://goldbox.today/products/74712"
-    },
-    {
-     "label": "다나와",
-     "url": "https://prod.danawa.com/info/?pcode=2334838"
+     "url": "https://rockettrue.com/deal/1703093047/"
     },
     {
      "label": "에누리",
-     "url": "https://price.enuri.com/catalog/54294101"
+     "url": "https://price.enuri.com/catalog/108438780"
+    },
+    {
+     "label": "다나와",
+     "url": "https://prod.danawa.com/info/?pcode=19919045"
+    },
+    {
+     "label": "프라이스로그",
+     "url": "https://prclg.com/product/659a25f9-35cc-4063-ade9-24377c074314"
+    }
+   ],
+   "verifiedAtLabel": "2026-12-28 07:45 (KST)"
+  },
+  {
+   "rank": 4,
+   "productId": "130164876",
+   "name": "듀라셀 알카라인 딜리버리팩 AA 건전지",
+   "option": "12개입 × 1개",
+   "category": "생활용품",
+   "image": "https://image10.coupangcdn.com/image/retail/images/412310958244662-3dcd620f-c07c-40db-9b83-0bcbf7ad1e4b.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF0836049&subid=antrichweb&pageKey=130164876&itemId=21259038751&vendorItemId=92378243213&traceid=V0-143-f0e7e0b4d5b695e9&pt=0&slot=3",
+   "price": 8310,
+   "regularPrice": 11880,
+   "unitPrice": "1개당 693원",
+   "compare": "정가 12,990원 대비 36% 할인 · 1개당 693원 · 추적 43회 중 역대 최저",
+   "compareSub": "네이버 최저 14,400원(배송비 포함)보다 6,090원 저렴 · 다나와·에누리 최저 10,700원(듀라셀 오리지널 알카라인 AA 12개·무료배송)보다 2,390원 저렴 · 로켓트루 추적 평균 12,331원보다 33% 저렴 · 골드박스 17회 등장으로 일반회원가 11,880원은 역대 일반 최저 10,000원보다 높고, 골드박스 투데이 기준 와우 최저 7,000원(9/16)보다는 1,310원 높음",
+   "evidence": [
+    {
+     "label": "골드박스 투데이",
+     "url": "https://goldbox.today/products/7133"
     },
     {
      "label": "로켓트루",
-     "url": "https://rockettrue.com/deal/4947594003/"
+     "url": "https://rockettrue.com/deal/130164876/"
+    },
+    {
+     "label": "다나와",
+     "url": "https://prod.danawa.com/info/?pcode=113486059"
+    },
+    {
+     "label": "에누리",
+     "url": "https://price.enuri.com/catalog/289912"
+    },
+    {
+     "label": "프리코",
+     "url": "https://prikko.io/products/450/options/4663"
     }
    ],
-   "verifiedAtLabel": "2026-12-27 07:40 (KST)"
+   "verifiedAtLabel": "2026-12-28 07:45 (KST)"
+  },
+  {
+   "rank": 5,
+   "productId": "320322651",
+   "name": "탐사 해달별 종이컵",
+   "option": "185ml × 1000개입",
+   "category": "주방용품",
+   "image": "https://img4c.coupangcdn.com/image/1025_amir_coupang_oct_80k/f7b6/4aa098afb2e7d3bc8f02de8f6384772771cab4e73f975f50f0d62df2234e.jpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF0836049&subid=antrichweb&pageKey=320322651&itemId=1025005985&vendorItemId=5467636541&traceid=V0-143-645283cb0765d8ed&pt=0&slot=13",
+   "price": 10990,
+   "regularPrice": 11980,
+   "unitPrice": "1개당 11원",
+   "compare": "정가 18,900원 대비 42% 할인 · 골드박스 4회 등장 · 와우가 역대 최저 10,990원 · 1개당 11원",
+   "compareSub": "에누리 178ml 최저 12,170원(배송비 3,000원 별도 → 합계 15,170원)보다 4,180원 저렴 · 에누리 185ml 최저 17,580원(무료배송)보다 6,590원 저렴 · 프라이스로그 51일 기록 최저 10,990원 · 단 로우차트 관측 역대 최저 9,120원 기록 있음",
+   "evidence": [
+    {
+     "label": "골드박스 투데이",
+     "url": "https://goldbox.today/products/68518"
+    },
+    {
+     "label": "로켓트루",
+     "url": "https://rockettrue.com/deal/320322651/"
+    },
+    {
+     "label": "에누리",
+     "url": "https://price.enuri.com/catalog/116387021"
+    },
+    {
+     "label": "로우차트",
+     "url": "https://www.lowchart.com/320322651-1025005985"
+    },
+    {
+     "label": "프라이스로그",
+     "url": "https://prclg.com/product/d2dc5caa-810e-451f-b6c4-39bf9e9e1608"
+    }
+   ],
+   "verifiedAtLabel": "2026-12-28 07:45 (KST)"
   }
  ]
 }
