@@ -30,6 +30,11 @@
     top5Desc: $('#top5Desc'),
     top5Verified: $('#top5Verified'),
     top5Note: $('#top5Note'),
+    shorts: $('#shorts'),
+    shortsGrid: $('#shortsGrid'),
+    shortsDesc: $('#shortsDesc'),
+    shortsVerified: $('#shortsVerified'),
+    shortsNote: $('#shortsNote'),
   };
 
   const HTML_ESCAPES = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
@@ -214,6 +219,78 @@
     }
   }
 
+  /* ---------- 쇼츠 추천 템 (data/shorts.json) ---------- */
+  function shortsCardHtml(item) {
+    const url = safeHttpUrl(item.url);
+    if (!url) return '';
+    const image = safeHttpUrl(item.image);
+    const name = escapeHtml(item.name);
+    const number = Number(item.number) || 0;
+    const badge = escapeHtml(item.badge || (number ? `쇼츠 #${number}` : '쇼츠'));
+    const metaLine = [item.category, item.option].filter(Boolean).map(escapeHtml).join(' · ');
+    const rating = item.rating ? `<span class="shorts-rating">★ ${escapeHtml(item.rating)}</span>` : '';
+    const reviews = item.reviews ? `<span class="shorts-reviews-count">리뷰 ${escapeHtml(item.reviews)}개</span>` : '';
+    const reviewMain = [rating, reviews].filter(Boolean).join(' · ');
+    const reviewsChecked = item.reviewsCheckedLabel
+      ? `<span class="shorts-reviews-note">(${escapeHtml(item.reviewsCheckedLabel)})</span>`
+      : '';
+    const reviewLine = [reviewMain, reviewsChecked].filter(Boolean).join(' ');
+    const highlights = (Array.isArray(item.highlights) ? item.highlights : [])
+      .map((s) => `<span class="shorts-chip">${escapeHtml(s)}</span>`)
+      .join('');
+    const priceNote = item.priceNote ? `<span class="shorts-price-note">${escapeHtml(item.priceNote)}</span>` : '';
+    const verified = item.verifiedAtLabel ? `<p class="shorts-verified-at">${escapeHtml(item.verifiedAtLabel)}</p>` : '';
+    const shortsRaw = typeof item.shortsUrl === 'string' ? item.shortsUrl.trim() : '';
+    const shortsUrl = shortsRaw ? safeHttpUrl(shortsRaw) : '';
+    const videoLink = shortsUrl
+      ? `<a class="shorts-video" href="${escapeHtml(shortsUrl)}" target="_blank" rel="noopener">▶ 쇼츠 영상 보기</a>`
+      : '';
+
+    const imgTag = image
+      ? `<img src="${escapeHtml(image)}" alt="${name}" loading="eager" decoding="async" referrerpolicy="no-referrer" onerror="this.style.display='none'">`
+      : '';
+
+    return (
+      `<article class="shorts-card" data-number="${number}">` +
+      `<a class="shorts-thumb" href="${escapeHtml(url)}" target="_blank" rel="noopener sponsored" aria-label="${name} 쿠팡에서 보기">` +
+      `<span class="shorts-badge">${badge}</span>` +
+      imgTag +
+      `</a>` +
+      `<div class="shorts-body">` +
+      (metaLine ? `<p class="shorts-meta">${metaLine}</p>` : '') +
+      `<h3 class="shorts-name">${name}</h3>` +
+      `<p class="shorts-price"><span class="shorts-amount">${formatWon(item.price)}</span><span class="won">원</span>${priceNote}</p>` +
+      (reviewLine ? `<p class="shorts-reviews">${reviewLine}</p>` : '') +
+      (highlights ? `<p class="shorts-highlights">${highlights}</p>` : '') +
+      verified +
+      `<div class="shorts-actions">` +
+      `<a class="shorts-cta" href="${escapeHtml(url)}" target="_blank" rel="noopener sponsored">쿠팡에서 보기 <span aria-hidden="true">↗</span></a>` +
+      videoLink +
+      `</div>` +
+      `</div></article>`
+    );
+  }
+
+  async function loadShorts() {
+    if (!els.shorts || !els.shortsGrid) return;
+    try {
+      const res = await fetch('data/shorts.json', { cache: 'no-store' });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const payload = await res.json();
+      // 배열 순서가 곧 노출 순서(최신·추천 먼저). number는 카드 배지에 쓴다.
+      const items = Array.isArray(payload.items) ? payload.items : [];
+      const html = items.map(shortsCardHtml).filter(Boolean).join('');
+      if (!html) return;
+      els.shortsGrid.innerHTML = html;
+      if (els.shortsDesc) els.shortsDesc.textContent = payload.subtitle || '';
+      if (els.shortsVerified) els.shortsVerified.textContent = payload.verifiedAtLabel ? `${payload.verifiedAtLabel} 확인` : '확인됨';
+      if (els.shortsNote) els.shortsNote.textContent = [payload.disclaimer, payload.note].filter(Boolean).join(' ');
+      els.shorts.hidden = false;
+    } catch (err) {
+      console.warn('shorts load failed', err);
+    }
+  }
+
   function activeTabLabel() {
     const groups = (state.data && state.data.groups) || [];
     const found = groups.find((g) => g.id === state.tab);
@@ -352,4 +429,5 @@
   bindEvents();
   load();
   loadTop5();
+  loadShorts();
 })();

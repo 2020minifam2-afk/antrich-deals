@@ -7,6 +7,7 @@
 
 ## 주요 기능
 
+- **쇼츠 추천 템** 섹션(히어로 바로 아래): 유튜브 쇼츠 「오늘의 해결템」(`@haegyeoltem365`)에서 소개한 제품을 `쇼츠 #1` 번호 배지와 함께 표시
 - **오늘 진짜 싼 TOP 5** 섹션(히어로 아래): 오늘 골드박스에서 이전 특가·오픈마켓 최저가와 교차 검증한 5개 상품을 순위 배지, 와우/일반 가격, 단위당 가격, 비교 근거, 출처 라벨과 함께 표시
 - 모바일 우선 반응형 카드 그리드 (2열 → 3열 → 4열 → 5열)
 - 카테고리 필터 탭: 전체 / 골드박스 / 식품·생필품 / 가전·디지털 / 뷰티·패션 / 생활·취미
@@ -29,6 +30,7 @@
 ├── app.js                      # deals.json 로드·필터·검색·정렬·렌더링
 ├── data/deals.json             # 수집된 상품 데이터 (자동 생성)
 ├── data/top5.json              # 오늘 진짜 싼 TOP 5 (수동 교차 검증, 자동 갱신에서 보존)
+├── data/shorts.json            # 쇼츠 추천 템 (유튜브 「오늘의 해결템」 소개 제품)
 ├── assets/                     # OG 이미지, 파비콘
 ├── scripts/fetch_deals.py      # 쿠팡 파트너스 Open API 수집 스크립트
 ├── .github/workflows/update-deals.yml  # 하루 3회 자동 갱신 워크플로
@@ -36,6 +38,13 @@
 ├── sitemap.xml
 └── .nojekyll                   # GitHub Pages에서 Jekyll 처리 비활성화
 ```
+
+## 쇼츠 추천 템 (`data/shorts.json`)
+
+- 유튜브 쇼츠 채널 「오늘의 해결템」(`@haegyeoltem365`)에서 소개한 제품을 쇼츠 번호(`쇼츠 #1`, `쇼츠 #2` …) 그대로 보여 주는 섹션입니다. `app.js`는 `data/shorts.json`을 불러와 히어로 바로 아래에 그리고, 파일이 없거나 비어 있으면 섹션을 숨깁니다.
+- `items`는 배열 순서가 곧 노출 순서입니다(최신·추천 먼저).
+- 각 항목 구성: `number`(쇼츠 번호), `badge`, `name`, `option`, `category`, `image`, `url`(공식 파트너스 링크, `subid=haegyeoltem`), `price`, `rating`, `reviews`, `reviewsCheckedLabel`, `highlights`, `verifiedAtLabel`, (선택) `shortsUrl`(유튜브 쇼츠 영상 URL — 있으면 「쇼츠 영상 보기」 버튼 표시)
+- 가격은 쿠팡 파트너스 API로 확인한 값만, 리뷰 수·평점은 확인 시점을 함께 표기합니다. `data/top5.json`·`data/deals.json`과 별도 파일이라 자동 갱신과 서로 덮어쓰지 않습니다.
 
 ## 오늘 진짜 싼 TOP 5 (`data/top5.json`)
 
