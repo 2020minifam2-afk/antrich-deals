@@ -226,7 +226,7 @@
     const image = safeHttpUrl(item.image);
     const name = escapeHtml(item.name);
     const number = Number(item.number) || 0;
-    const badge = escapeHtml(item.badge || (number ? `쇼츠 #${number}` : '쇼츠'));
+    const badge = escapeHtml(item.badge || '추천템');
     const metaLine = [item.category, item.option].filter(Boolean).map(escapeHtml).join(' · ');
     const rating = item.rating ? `<span class="shorts-rating">★ ${escapeHtml(item.rating)}</span>` : '';
     const reviews = item.reviews ? `<span class="shorts-reviews-count">리뷰 ${escapeHtml(item.reviews)}개</span>` : '';
